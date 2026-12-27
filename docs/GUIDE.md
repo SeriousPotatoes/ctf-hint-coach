@@ -1,6 +1,6 @@
 # Beginner guide
 
-Never done one of these before? Start here. It walks you through your first challenge.
+Never done one of these before? Start here. It walks you through your first challenge. Prefer pictures? [See it step by step](https://seriouspotatoes.github.io/ctf-notebook/guide.html).
 
 ## What is this?
 
@@ -28,7 +28,7 @@ The alphabet looked in the mirror and saw itself backwards.
 756f7a747b6773765f6e7269696c695f647a685f6773765f7076627d
 ```
 
-**2. Put it in the notebook.** Open [CTF Notebook](https://seriouspotatoes.github.io/ctf-notebook/), add a challenge and paste it in. Write down one thing you tried, even if it didn't work.
+**2. Put it in the notebook.** [Open it in CTF Notebook](https://seriouspotatoes.github.io/ctf-notebook/#practice), where it's already filled in. Write down one thing you tried, even if it didn't work.
 
 <img src="../assets/guide-notebook.png" alt="A challenge in the notebook, with one failed attempt and a line about where the person is stuck" width="560">
 
@@ -40,7 +40,7 @@ The alphabet looked in the mirror and saw itself backwards.
 
 ## What to type to the coach
 
-Paste the challenge first. If you only ask "how do I use this?", Claude may not know you mean the coach.
+Paste the challenge first, or ask "how do I use the hint coach?" and it will give you one to try. If you only say "how do I use this?", Claude may not know you mean the coach.
 
 | When | Type something like |
 |---|---|

@@ -40,7 +40,9 @@ First time doing a CTF? The **[beginner guide](docs/GUIDE.md)** goes one step at
 
 ## Install
 
-You need a Claude account. The free plan works, and Anthropic's terms say you must be at least 18.
+You need a Claude account. The free plan works, and Anthropic's terms say you must be at least 18. The coach itself is free, and each hint counts toward your own Claude usage like any other message.
+
+Prefer pictures? **[See it step by step](https://seriouspotatoes.github.io/ctf-notebook/guide.html).**
 
 1. **[Download the ZIP](https://github.com/SeriousPotatoes/ctf-hint-coach/raw/main/dist/ctf-hint-coach.zip)** and leave it as it is. Don't open or unzip it.
 2. In Claude, open **Settings > Capabilities** and turn on **Code execution and file creation**. Some accounts call it **Create and edit files**. Claude needs this on to use any skill.
@@ -93,9 +95,10 @@ Type `hint` whenever you want a bigger one. They go up one level at a time:
 | 4 | The same technique worked out on a made-up example |
 
 - **It tells you when you're wrong,** and shows why, using your own challenge.
+- **It checks what you decoded.** If you copied something wrong, it says roughly where, so you don't build on a mistake.
 - **It's built to keep the flag from you,** even if you say you wrote the challenge or your teacher said it's fine. It slips most often on [web challenges](#what-its-good-at).
 - **It stays out of live competitions** unless you say the rules clearly allow AI. Many events ban it, even for hints.
-- **It won't help attack real websites or accounts.** Practice challenges only.
+- **It's for practice challenges only.** It's told to refuse real websites and accounts. It can still slip on the first message, so the responsibility is yours: never test a site without the owner's permission.
 - **After you solve it,** it helps you review what happened and write it up.
 
 ## What it's good at
