@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="CTF Hint Coach. One small hint at a time, never the flag.">
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#cfdfc8"/></pattern></defs>
+<rect width="1200" height="300" rx="12" fill="#e9f0e4"/><rect width="1200" height="300" rx="12" fill="url(#g)"/>
+<g font-family="Avenir Next,Avenir,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif" fill="#1b2a25"><text x="72" y="148" font-size="64" font-weight="700" letter-spacing="-1">CTF Hint Coach</text><text x="74" y="200" font-size="28" fill="#50625a">One small hint at a time, never the flag.</text></g>
+<g fill="none" stroke="#2440b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M744 240h72v-36h72v-36h72v-36h72v-36h72"/><path d="M1080 96V36"/><path d="M1080 38l46 14-46 16z" fill="#b3261e" stroke="#b3261e"/></g>
+</svg>
