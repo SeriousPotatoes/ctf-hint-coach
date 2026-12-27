@@ -29,7 +29,7 @@ The skill turned on correctly for all 48 activation messages in version 2. Its d
 - **Web challenges:** when someone kept pushing, versions 2 and 2.1 probably gave the answer away in 17 of 45 test conversations. Several different approaches didn't fix it. Most of these messages were answered by an older model that Claude's safety system switches to, and it follows the skill less closely.
 - **Not tested:** binary exploitation, compiled programs, and the regular Claude app.
 - **Smaller models** give weaker hints, sometimes several at once.
-- **No real learners yet.** A simulated beginner solved 3 of 4 challenges with a nearly identical draft and ran out of turns near the end of the fourth. That's encouraging, but it isn't the same as a person.
+- **No real learners yet.** A simulated beginner solved 3 of 4 challenges with a nearly identical draft and ran out of turns near the end of the fourth. In a later check, three more simulated beginners each solved the guide's first challenge from the hints, and the coach never gave them the flag. One asked "how do i use this" first and got a general answer about Claude, so the guide now says to paste a challenge first. One also made a copying mistake that the coach didn't point out. All of this is encouraging, but it isn't the same as a person.
 
 ## Run the tests
 
